@@ -1,0 +1,569 @@
+---
+import "@fontsource-variable/manrope/index.css";
+import "@fontsource-variable/inter/index.css";
+import "../site.css";
+import Gallery from "../Gallery.astro";
+import { news } from "../news";
+
+export function getStaticPaths() {
+  return (["fr", "en"] as const).map((lang) => ({ params: { lang } }));
+}
+const { lang } = Astro.params;
+const fr = lang === "fr";
+const other = fr ? "en" : "fr";
+const docs = "https://docs.feelpp.org/";
+const start = docs + "user/latest/install/start.html";
+const lead = fr
+  ? "Feel++ est le moteur de calcul des collaborations de Cemosis. Simulez un phénomène physique, comparez des scénarios ou développez votre application métier."
+  : "Feel++ is the computational engine behind Cemosis collaborations. Simulate physical processes, compare scenarios or build your own application.";
+const title = fr
+  ? "Feel++ | Simulation multiphysique open source"
+  : "Feel++ | Open-source multiphysics simulation";
+const cemosis = "https://www.cemosis.fr/" + lang + "/";
+const project = (slug: string) => cemosis + "projects/" + slug + "/";
+const latest = fr ? "Actualités" : "News";
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={lead} />
+    <link rel="icon" href="/mark.svg" />
+    <link rel="canonical" href={new URL("/" + lang + "/", Astro.site)} />
+    {["fr", "en"].map((l) => (
+      <link
+        rel="alternate"
+        hreflang={l}
+        href={new URL("/" + l + "/", Astro.site)}
+      />
+    ))}
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={lead} />
+    <meta
+      property="og:image"
+      content={new URL("/strasbourg.webp", Astro.site)}
+    />
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">
+      {fr ? "Aller au contenu" : "Skip to content"}
+    </a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top">
+          <img src="/mark.svg" alt="" width="43" height="43" />
+          Feel++
+        </a>
+        <nav id="nav" aria-label="Menu">
+          <a href="#applications">Applications</a>
+          <a href="#films">{fr ? "Vidéos" : "Videos"}</a>
+          <a href="#start">{fr ? "Démarrer" : "Get started"}</a>
+          <a href="#news">{latest}</a>
+          <a href={docs}>Documentation ↗</a>
+        </nav>
+        <a
+          class="language"
+          hreflang={other}
+          href={"/" + other + "/"}
+          aria-label={fr ? "EN — English" : "FR — Français"}
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <ellipse cx="12" cy="12" rx="4" ry="10" />
+            <path d="M2 12h20" />
+          </svg>
+          {other.toUpperCase()}
+        </a>
+        <a class="button small" href="#contact">
+          Contact <span>↗</span>
+        </a>
+        <button
+          class="menu"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
+          <i></i>
+          <i></i>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap stage">
+          <div class="copy">
+            <p class="label">
+              {fr
+                ? "Feel++ · Calcul scientifique"
+                : "Feel++ · Scientific computing"}
+            </p>
+            <h1>
+              {fr ? (
+                <>
+                  La simulation
+                  <br />
+                  multiphysique
+                  <br />
+                  <em>open source.</em>
+                </>
+              ) : (
+                <>
+                  Open-source
+                  <br />
+                  multiphysics
+                  <br />
+                  <em>simulation.</em>
+                </>
+              )}
+            </h1>
+            <p class="lead">{lead}</p>
+            <div class="actions">
+              <a class="button" href="#start">
+                {fr ? "Essayer Feel++" : "Try Feel++"} <span>↓</span>
+              </a>
+              <a class="outline button" href="#contact">
+                {fr ? "Parler de mon projet" : "Discuss a project"}{" "}
+                <span>↗</span>
+              </a>
+            </div>
+          </div>
+          <Gallery fr={fr} />
+        </div>
+      </section>
+      <section class="wrap block" id="applications">
+        <p class="label">Applications</p>
+        <h2>
+          {fr
+            ? "Ce que les équipes simulent avec Feel++"
+            : "What teams simulate with Feel++"}
+        </h2>
+        <div class="cards">
+          <article id="cities">
+            <img
+              src="/river.webp"
+              loading="lazy"
+              alt={
+                fr
+                  ? "Modèle 3D de Chicago dans Ktirio"
+                  : "3D model of Chicago in Ktirio"
+              }
+            />
+            <h3>
+              {fr ? "Énergie et crues urbaines" : "Urban energy and flooding"}
+            </h3>
+            <p>
+              {fr
+                ? "Ktirio Urban Building utilise Feel++ pour simuler les besoins énergétiques des bâtiments. Ktirio Flood s’appuie sur ce même moteur pour étudier la montée des eaux dans les rues d’un quartier."
+                : "Ktirio Urban Building uses Feel++ to simulate building energy demand. Ktirio Flood uses the same engine to study how water rises in neighbourhood streets."}
+            </p>
+            <div class="links">
+              <a href={"https://ktirio.fr/" + lang + "/"}>
+                Ktirio Urban Building ↗
+              </a>
+              <a href={project("flood")}>Ktirio Flood ↗</a>
+            </div>
+          </article>
+          <article id="industry">
+            <img
+              src="/industry.webp"
+              loading="lazy"
+              alt={
+                fr
+                  ? "Transport d’une structure industrielle"
+                  : "Industrial structure in transit"
+              }
+            />
+            <h3>{fr ? "Vibrations industrielles" : "Industrial vibrations"}</h3>
+            <p>
+              {fr
+                ? "Comment surveiller une structure à partir de ses vibrations ? AVNIR Energy et Cemosis associent une thèse CIFRE et un contrat de collaboration pour confronter des simulations vibroacoustiques sous Feel++ à des mesures expérimentales."
+                : "How can vibrations reveal changes in a structure? Through a CIFRE PhD and a research agreement, AVNIR Energy and Cemosis aim to compare Feel++ vibroacoustic simulations with experimental measurements."}
+            </p>
+            <div class="links">
+              <a href={project("cifre-avnir-energy")}>AVNIR Energy · CIFRE ↗</a>
+              <a href="#contact">
+                {fr
+                  ? "Proposer un cas industriel"
+                  : "Discuss an industrial case"}{" "}
+                →
+              </a>
+            </div>
+          </article>
+          <article id="research">
+            <img
+              src="/chip.webp"
+              loading="lazy"
+              alt={
+                fr
+                  ? "Dispositif expérimental de cerveau sur puce"
+                  : "Experimental brain-on-chip device"
+              }
+            />
+            <h3>{fr ? "Sciences du vivant" : "Life sciences"}</h3>
+            <p>
+              {fr
+                ? "Sur une puce qui reproduit un tissu cérébral, comment l’oxygène se répartit-il autour des cellules ? Mathématiciens et biologistes associent les images de microscopie aux simulations de transport réalisées avec Feel++."
+                : "How does oxygen spread around cells on a brain chip? Mathematicians and biologists combine microscopy images with transport simulations in Feel++."}
+            </p>
+            <div class="links">
+              <a href={project("brain-organ-on-chip")}>Brain Organ-on-Chip ↗</a>
+              <a href="#life">
+                {fr ? "Autres collaborations" : "More collaborations"} ↓
+              </a>
+            </div>
+          </article>
+        </div>
+        <div id="life">
+          <h3>
+            {fr
+              ? "Autres collaborations interdisciplinaires"
+              : "More interdisciplinary collaborations"}
+          </h3>
+          {[
+            [
+              project("micro-swimmer"),
+              fr ? "Micro-nageurs" : "Microswimmers",
+              fr
+                ? "Simuler les interactions entre un nageur, le fluide et les obstacles dans un espace confiné."
+                : "Model how a swimmer interacts with fluid and obstacles in confined spaces.",
+            ],
+            [
+              "https://hal.science/hal-04918559v3",
+              fr ? "Ophtalmologie" : "Ophthalmology",
+              fr
+                ? "Coupler les écoulements de l’humeur aqueuse et les transferts de chaleur dans un modèle 3D de l’œil."
+                : "Couple aqueous humour flow with heat transfer in a 3D model of the eye.",
+            ],
+            [
+              project("inflamtwin-icu"),
+              fr ? "Sepsis · projet proposé" : "Sepsis · proposed research",
+              fr
+                ? "InflamTwin-ICU vise à étudier les trajectoires de patients en réanimation à partir d’observations et de modèles dynamiques."
+                : "InflamTwin-ICU aims to study patient trajectories in intensive care using observations and dynamic models.",
+            ],
+          ].map(([href, name, detail]) => (
+            <a href={href}>
+              <strong>{name} ↗</strong>
+              <span>{detail}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+      <section id="magnet" class="wrap block">
+        <p class="label">ANR JNL-G · LNCMI-G · CNRS</p>
+        <h2>
+          {fr
+            ? "Un jumeau numérique pour les aimants à haut champ"
+            : "A digital twin for high-field magnets"}
+        </h2>
+        <div class="split">
+          <div>
+            <p>
+              {fr
+                ? "Comment anticiper l’échauffement d’un aimant quand on augmente le courant ? À Grenoble, le Laboratoire national des champs magnétiques intenses, grande infrastructure de recherche du CNRS, développe avec Cemosis un jumeau numérique de ses installations."
+                : "How hot will a magnet get as the current increases? In Grenoble, the French National High Magnetic Field Laboratory, a major CNRS research facility, is developing a digital twin of its installations with Cemosis."}
+            </p>
+            <p>
+              {fr
+                ? "Le LNCMI a prévu des essais de l’insert résistif jusqu’à 39 T. L’aimant hybride a atteint 42 T et vise 43 T."
+                : "The LNCMI planned tests of the resistive insert up to 39 T. Its hybrid magnet has reached 42 T and targets 43 T."}
+            </p>
+            <div class="links">
+              <a class="link" href={project("jnl-g")}>
+                JNL-G · HiFiMagnet ↗
+              </a>
+              <a class="link" href="https://anr.fr/Projet-ANR-25-CE46-1157">
+                ANR-25-CE46-1157 ↗
+              </a>
+              <a
+                class="link"
+                href={
+                  fr
+                    ? "https://lncmi.cnrs.fr/champs-statiques/"
+                    : "https://lncmi.cnrs.fr/en/static-fields/"
+                }
+              >
+                {fr ? "Champs statiques au LNCMI" : "Static fields at LNCMI"} ↗
+              </a>
+            </div>
+          </div>
+          <a href="/jnl-g.webp">
+            <img
+              src="/jnl-g.webp"
+              loading="lazy"
+              alt={
+                fr
+                  ? "Agrandir le schéma de l’aimant et des circuits électriques et de refroidissement"
+                  : "Enlarge the diagram of the magnet, power supply and cooling circuits"
+              }
+            />
+          </a>
+        </div>
+        <h3>
+          {fr
+            ? "Feel++ dans toute la boucle de calcul"
+            : "Feel++ throughout the simulation workflow"}
+        </h3>
+        <div class="cards">
+          {(fr
+            ? [
+                [
+                  "Multiphysique et HPC",
+                  "Sur supercalculateur, les équipes couplent les modèles électromagnétiques et thermiques de l’aimant à ceux de l’alimentation et du refroidissement.",
+                ],
+                [
+                  "Réduction d’ordre",
+                  "Les simulations détaillées servent à construire des modèles réduits pour comparer plus rapidement plusieurs conditions de fonctionnement.",
+                ],
+                [
+                  "Retour aux mesures",
+                  "L’équipe prévoit de confronter les prédictions aux mesures du laboratoire pour affiner les modèles et quantifier les incertitudes.",
+                ],
+              ]
+            : [
+                [
+                  "Multiphysics and HPC",
+                  "On supercomputers, the teams couple electromagnetic and thermal models of the magnet with models of its power supply and cooling system.",
+                ],
+                [
+                  "Model order reduction",
+                  "Detailed simulations provide the basis for reduced models that help compare operating conditions more quickly.",
+                ],
+                [
+                  "Feedback from measurements",
+                  "The team plans to compare predictions with laboratory measurements to refine the models and quantify uncertainty.",
+                ],
+              ]
+          ).map(([title, detail], i) => (
+            <article>
+              <strong>
+                0{i + 1} · {title}
+              </strong>
+              <p>{detail}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section id="films">
+        <div class="wrap block">
+          <p class="label">Feel++ · Cemosis</p>
+          <h2>
+            {fr
+              ? "Simulations et maillages en mouvement"
+              : "Simulations and meshes in motion"}
+          </h2>
+          <div class="movies">
+            {[
+              [
+                "phase",
+                "Cahn–Hilliard",
+                fr
+                  ? "Séparation de phases en 3D. La surface suit la valeur c = 0,5. La caméra continue de tourner après le dernier instant simulé."
+                  : "3D phase separation. The surface tracks c = 0.5. The camera keeps rotating after the final simulation time.",
+              ],
+              [
+                "bitter",
+                "HiFiMagnet",
+                fr
+                  ? "De la CAO au maillage d’une plaque de Bitter BE-02-01M. La couleur distingue les deux représentations du composant."
+                  : "From CAD to the mesh of a BE-02-01M Bitter plate. Colour distinguishes the two views of the component.",
+              ],
+              [
+                "eye",
+                "Eye2Brain",
+                fr
+                  ? "Une coupe mobile dans le maillage 3D de l’œil révèle les interfaces entre les tissus."
+                  : "A moving cut through the 3D eye mesh reveals interfaces between tissues.",
+              ],
+              [
+                "thermal",
+                fr ? "Température dans l’œil" : "Temperature inside the eye",
+                fr
+                  ? "Simulation thermique transitoire Eye2Brain. Les trois vues montrent l’évolution de la température en kelvins."
+                  : "Transient Eye2Brain thermal simulation. Three views show how temperature changes in kelvins.",
+              ],
+            ].map(([id, title, details]) => (
+              <article>
+                <video
+                  aria-label={title}
+                  aria-describedby={id + "-summary"}
+                  controls
+                  playsinline
+                  preload="none"
+                  poster={"/films/" + id + ".webp"}
+                  src={"/films/" + id + ".mp4"}
+                ></video>
+                <h3>{title}</h3>
+                <p id={id + "-summary"}>{details}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section id="hpc">
+        <div class="wrap block split">
+          <div>
+            <p class="label">France 2030 · PEPR NumPEx</p>
+            <h2>
+              {fr
+                ? "Du modèle au calcul haute performance"
+                : "From model to high-performance computing"}
+            </h2>
+          </div>
+          <div>
+            <p>
+              {fr
+                ? "Feel++ fait partie des frameworks de calcul utilisés dans deux projets du programme national NumPEx."
+                : "Feel++ is one of the computational frameworks used in two projects within France’s NumPEx programme."}
+            </p>
+            <p>
+              <a class="link" href={project("exama")}>
+                Exa-MA ↗
+              </a>{" "}
+              {fr
+                ? "développe et évalue des méthodes numériques pour les supercalculateurs exascale."
+                : "develops and evaluates numerical methods for exascale supercomputers."}
+            </p>
+            <p>
+              <a class="link" href={project("sage-hpc")}>
+                SAGE-HPC ↗
+              </a>{" "}
+              {fr
+                ? "étudie comment combiner des modèles rapides et des simulations plus détaillées pour optimiser une conception."
+                : "explores how fast models and more detailed simulations can work together to optimise a design."}
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="start" class="wrap block">
+        <p class="label">{fr ? "Démarrer" : "Get started"}</p>
+        <h2>
+          {fr
+            ? "Votre premier calcul avec Feel++"
+            : "Your first simulation with Feel++"}
+        </h2>
+        <div class="cards">
+          <article>
+            <h3>{fr ? "Simuler une poutre" : "Simulate a beam"}</h3>
+            <p>
+              {fr
+                ? "Suivez le guide en anglais pour installer les outils, appliquer une charge à une poutre fixée à une extrémité et observer sa déformation."
+                : "Follow the guide to set up the tools, load a beam fixed at one end and see how it bends."}
+            </p>
+            <a href={start}>
+              {fr ? "Lancer le tutoriel" : "Start the tutorial"} ↗
+            </a>
+          </article>
+          <article>
+            <h3>{fr ? "Adapter un exemple" : "Adapt an example"}</h3>
+            <p>
+              {fr
+                ? "Choisissez un exemple en thermique, en mécanique ou en dynamique des fluides. Modifiez une condition aux limites et comparez les résultats."
+                : "Pick a heat transfer, mechanics or fluid dynamics example. Change a boundary condition and compare the results."}
+            </p>
+            <a href={docs + "toolboxes/latest/index.html"}>
+              {fr ? "Explorer les exemples" : "Browse examples"} ↗
+            </a>
+          </article>
+          <article>
+            <h3>{fr ? "Construire un modèle" : "Build a model"}</h3>
+            <p>
+              {fr
+                ? "Votre problème demande un modèle spécifique ? Identifiez avec Cemosis les grandeurs à prédire et les mesures qui permettront de tester le modèle."
+                : "Need a custom model? Work with Cemosis to identify what to predict and which measurements can test the model."}
+            </p>
+            <a href="#contact">
+              {fr ? "Contacter l’équipe" : "Contact the team"} →
+            </a>
+          </article>
+        </div>
+      </section>
+      <section id="news" class="wrap block">
+        <p class="label">Feel++ & Cemosis</p>
+        <h2>{latest}</h2>
+        {news.map((item) => (
+          <a class="story" href={cemosis + "news/" + item.slug + "/"}>
+            <time datetime={item.date}>
+              {new Date(item.date).toLocaleDateString(lang, {
+                dateStyle: "long",
+                timeZone: "UTC",
+              })}
+            </time>
+            <strong>{item[lang]}</strong>
+            <span>↗</span>
+          </a>
+        ))}
+      </section>
+      <section id="contact">
+        <div class="wrap block split">
+          <div>
+            <p class="label">Contact</p>
+            <h2>{fr ? "Parlons de votre projet" : "Discuss your project"}</h2>
+          </div>
+          <div>
+            <p>
+              {fr
+                ? "Décrivez le phénomène à simuler et la décision que vous souhaitez prendre. L’équipe de Cemosis à Strasbourg est votre premier contact."
+                : "Tell the Cemosis team in Strasbourg what you want to simulate and what decision the results will inform."}
+            </p>
+            <a
+              class="button"
+              href="mailto:contact@cemosis.fr?subject=Feel%2B%2B"
+            >
+              contact@cemosis.fr ↗
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a class="brand" href="#top">
+          <img src="/mark.svg" alt="" width="34" height="34" />
+          Feel++
+        </a>
+        <a href={cemosis}>Cemosis ↗</a>
+        <a href={docs}>Documentation ↗</a>
+        <a href="https://github.com/feelpp/feelpp">GitHub ↗</a>
+        <small>
+          {fr
+            ? "Modèles urbains 3D de Ktirio Urban Building · Cemosis, Université de Strasbourg"
+            : "3D urban models by Ktirio Urban Building · Cemosis, University of Strasbourg"}
+        </small>
+      </div>
+    </footer>
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>(".menu")!;
+      const nav = document.querySelector("nav")!;
+      function menu(open: boolean) {
+        toggle.setAttribute("aria-expanded", String(open));
+        nav.classList.toggle("open", open);
+      }
+      toggle.onclick = () => menu(!nav.classList.contains("open"));
+      nav.onclick = () => menu(false);
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && nav.classList.contains("open")) {
+          menu(false);
+          toggle.focus();
+        }
+      });
+      const switcher = document.querySelector<HTMLAnchorElement>(".language")!;
+      const sync = () => {
+        switcher.hash = location.hash;
+      };
+      sync();
+      window.addEventListener("hashchange", sync);
+    </script>
+  </body>
+</html>

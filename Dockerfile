@@ -1,3 +1,2 @@
-FROM nginx:latest
-
-COPY public/ /usr/share/nginx/html/
+FROM nginx:alpine
+COPY site/dist/ /usr/share/nginx/html/

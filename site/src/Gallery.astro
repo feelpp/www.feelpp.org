@@ -1,0 +1,86 @@
+---
+interface Props {
+  fr: boolean;
+}
+const { fr } = Astro.props;
+const views = [
+  [
+    "strasbourg",
+    fr
+      ? "Ktirio · Strasbourg au coucher du soleil"
+      : "Ktirio · Strasbourg at sunset",
+  ],
+  [
+    "downtown",
+    fr ? "Ktirio · Centre-ville de Chicago" : "Ktirio · Downtown Chicago",
+  ],
+  [
+    "river",
+    fr
+      ? "Ktirio · Chicago et le lac Michigan"
+      : "Ktirio · Chicago and Lake Michigan",
+  ],
+];
+---
+
+<figure aria-label={fr ? "Modèles urbains Ktirio" : "Ktirio urban models"}>
+  <div class="scene">
+    {views.map(([name, title], i) => (
+      <img
+        src={"/" + name + ".webp"}
+        alt={title}
+        hidden={i !== 0}
+        fetchpriority={i === 0 ? "high" : "low"}
+      />
+    ))}
+  </div>
+  <figcaption>
+    <div aria-live="polite">
+      {views.map(([, title], i) => (
+        <span hidden={i !== 0}>
+          <b>0{i + 1} / 03</b> {title}
+        </span>
+      ))}
+    </div>
+    {[-1, 1].map((step, i) => (
+      <button
+        type="button"
+        data-step={step}
+        aria-label={
+          (fr
+            ? ["Illustration précédente", "Illustration suivante"]
+            : ["Previous illustration", "Next illustration"])[i]
+        }
+      >
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          aria-hidden="true"
+        >
+          <path d="M3 12h17m-7-7 7 7-7 7" />
+        </svg>
+      </button>
+    ))}
+  </figcaption>
+</figure>
+<script>
+  const frames = document.querySelectorAll<HTMLImageElement>(".scene img");
+  const captions = document.querySelectorAll<HTMLElement>("figcaption span");
+  let current = 0;
+  document
+    .querySelectorAll<HTMLButtonElement>("[data-step]")
+    .forEach((button) => {
+      button.onclick = () => {
+        current =
+          (current + Number(button.dataset.step) + frames.length) %
+          frames.length;
+        frames.forEach(
+          (frame, i) => (frame.hidden = captions[i].hidden = i !== current),
+        );
+      };
+    });
+</script>

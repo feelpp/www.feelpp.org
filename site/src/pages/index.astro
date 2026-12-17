@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Feel++</title>
+    <script is:inline>
+      const lang = /^fr\b/i.test(navigator.language) ? "fr" : "en";
+      location.replace("/" + lang + "/" + location.search + location.hash);
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0;url=/en/" />
+    </noscript>
+  </head>
+  <body>
+    <a href="/fr/">Français</a> · <a href="/en/">English</a>
+  </body>
+</html>
