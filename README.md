@@ -71,8 +71,7 @@ HAL translations when available, falling back to the original title.
 Run `python3 scripts/test_harvest.py` and `python3 scripts/harvest.py`
 from `site/` to refresh locally. Pull requests and offline builds use the
 checked-in snapshot. The nightly build updates the Pages artifact without
-writing commits. An unsuccessful refresh stops deployment and leaves the
-previous site online. Retry via Actions → Website → Run workflow.
+writing commits. An unsuccessful refresh retains the cached collection and emits a warning. Retry via Actions → Website → Run workflow.
 
 The four latest items appear below News. Search and filters run locally.
 Maintain optional project cross-links by HAL ID in `src/Publications.astro`.
@@ -106,5 +105,8 @@ data-original-url). When linking to Feel++ as a dependency in an original
 article, use an ordinary reference. The importer skips explicit mirrors,
 pairs languages by slug, and gives GitHub precedence for duplicate titles.
 Unmarked paraphrases may require editorial review. Undated stories appear
-after dated ones. A failed fetch stops publication, leaving the last
-successful Pages deployment in place.
+after dated ones. The nightly job restores both JSON snapshots from the latest successful
+main build cache. Each importer replaces its snapshot atomically on success.
+If one fetch fails, the other feed still updates. Cache misses use the
+checked-in snapshots. Pull requests never restore or save production data.
+Failed tests or builds stop deployment.

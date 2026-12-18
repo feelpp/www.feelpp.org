@@ -35,14 +35,31 @@ jobs:
       - run: python3 -m pip install -r scripts/news-requirements.txt
       - run: python3 scripts/test_harvest.py
       - run: python3 scripts/test_news.py
+      - name: Restore last successful news and HAL snapshots
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/cache@v4
+        with:
+          path: |
+            site/src/data/news.json
+            site/src/data/publications.json
+          key: public-feeds-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: public-feeds-v1-
       - name: Harvest Feel++ announcements and original partner news
         if: github.event_name != 'pull_request'
-        run: python3 scripts/news.py
+        run: |
+          python3 scripts/news.py || {
+            test -s src/data/news.json || exit 1
+            echo "::warning::News refresh failed. Retaining the previous news snapshot."
+          }
         env:
           GH_TOKEN: ${{ secrets.DISCUSSIONS_TOKEN || github.token }}
       - name: Harvest FEEL publications from HAL
         if: github.event_name != 'pull_request'
-        run: python3 scripts/harvest.py
+        run: |
+          python3 scripts/harvest.py || {
+            test -s src/data/publications.json || exit 1
+            echo "::warning::HAL refresh failed. Retaining the previous publications snapshot."
+          }
       - run: npm ci
       - run: npm run check
       - run: npm run build
