@@ -20,8 +20,8 @@ and English otherwise. Language switching preserves the current section.
 ## Editorial changes
 
 - Update both languages in `site/src/pages/[lang].astro`.
-- Add news in reverse chronological order to `site/src/news.ts`. Check that
-  each Cemosis article slug works in both languages.
+- Publish original news in the Feel++ Announcements category or on the
+  partner site. See the harvesting rules below.
 - The industrial structure image comes from the Cemosis CIFRE project.
   The urban view is the Ktirio Urban Building river-lake rendering.
   Ktirio also provides the gallery views (gui-soleil, downtown, river-lake).
@@ -76,3 +76,35 @@ previous site online. Retry via Actions → Website → Run workflow.
 
 The four latest items appear below News. Search and filters run locally.
 Maintain optional project cross-links by HAL ID in `src/Publications.astro`.
+
+## News
+
+At 00:37 Europe/Paris the same workflow harvests public Announcements from
+`feelpp/feelpp` via GitHub GraphQL and discovers partner articles through
+the published Cemosis and Ktirio sitemaps. It also runs on main pushes and
+manual deployments. Local and PR builds use `site/src/data/news.json`.
+
+From `site/` with Python 3.12 in a virtual environment and gh authenticated,
+run the following commands.
+
+```sh
+python3 -m pip install -r scripts/news-requirements.txt
+python3 scripts/test_news.py
+python3 scripts/news.py
+```
+
+The importer indexes source titles, dates and links only. It never writes
+to partner sites, creates discussions or triggers their workflows. The
+partner allowlist includes only localized Cemosis news articles and Ktirio
+stories. It excludes discussion mirrors and feed pages. The title, lead
+or body must mention Feel++ or Feelpp in at least one translation. A
+navigation link or a link URL alone does not qualify.
+
+Use a self-canonical URL for originals. Mark republications with their
+original canonical URL or an explicit source link (rel="via" or
+data-original-url). When linking to Feel++ as a dependency in an original
+article, use an ordinary reference. The importer skips explicit mirrors,
+pairs languages by slug, and gives GitHub precedence for duplicate titles.
+Unmarked paraphrases may require editorial review. Undated stories appear
+after dated ones. A failed fetch stops publication, leaving the last
+successful Pages deployment in place.

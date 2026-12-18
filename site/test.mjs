@@ -72,6 +72,30 @@ try {
     await page.locator(".brand").first().click();
     if (width <= 1020) await page.click(".menu");
     await page.click('nav a[href="#news"]');
+    const stories = page.locator("#news .story");
+    const total = await stories.count();
+    assert.equal(
+      await page.locator("#news .story:visible").count(),
+      Math.min(total, 5),
+    );
+    if (total > 5) await page.click("#news summary");
+    assert.equal(await page.locator("#news .story:visible").count(), total);
+    const urls = await stories.evaluateAll((rows) =>
+      rows.map((row) => row.href),
+    );
+    assert.equal(new Set(urls).size, total);
+    assert.ok(urls.some((url) => url.startsWith("https://github.com/")));
+    assert.ok(
+      urls.every(
+        (url) =>
+          !url.includes("feelpp.org/") &&
+          !url.includes("cemosis.fr/" + locale + "/discussions/"),
+      ),
+    );
+    assert.equal(
+      await page.evaluate(() => document.documentElement.scrollWidth),
+      width,
+    );
     await page.click(".language");
     await page.waitForURL("**/" + (locale === "fr" ? "en" : "fr") + "/#news");
     if ([390, 1280].includes(width)) {

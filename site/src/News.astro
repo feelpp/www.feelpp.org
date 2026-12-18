@@ -1,0 +1,50 @@
+---
+import news from "./data/news.json";
+interface Props {
+  lang: "fr" | "en";
+}
+const { lang } = Astro.props;
+const fr = lang === "fr";
+const limit = 5;
+import NewsRow from "./NewsRow.astro";
+---
+
+<section id="news" class="wrap block">
+  <p class="label">
+    {fr ? "Feel++ et ses partenaires" : "Feel++ and partners"}
+  </p>
+  <h2>{fr ? "Actualités" : "News"}</h2>
+  {news.slice(0, limit).map((item) => (
+    <NewsRow item={item} lang={lang} />
+  ))}
+  {news.length > limit && (
+    <details>
+      <summary>
+        <span>
+          {fr ? "Voir les autres actualités" : "More news"} (
+          {news.length - limit})
+        </span>
+      </summary>
+      {news.slice(limit).map((item) => (
+        <NewsRow item={item} lang={lang} />
+      ))}
+    </details>
+  )}
+</section>
+<style>
+  details {
+    border-top: 1px solid #cad6e1;
+  }
+  summary {
+    cursor: pointer;
+    color: var(--blue);
+    font-weight: 650;
+    padding: 18px 0;
+  }
+  summary:hover span {
+    text-decoration: underline;
+  }
+  details :global(.story:first-of-type) {
+    margin-top: 0;
+  }
+</style>

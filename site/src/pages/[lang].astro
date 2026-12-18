@@ -4,7 +4,7 @@ import "@fontsource-variable/inter/index.css";
 import "../site.css";
 import Publications from "../Publications.astro";
 import Gallery from "../Gallery.astro";
-import { news } from "../news";
+import News from "../News.astro";
 
 export function getStaticPaths() {
   return (["fr", "en"] as const).map((lang) => ({ params: { lang } }));
@@ -491,22 +491,7 @@ const latest = fr ? "Actualités" : "News";
           </article>
         </div>
       </section>
-      <section id="news" class="wrap block">
-        <p class="label">Feel++ & Cemosis</p>
-        <h2>{latest}</h2>
-        {news.map((item) => (
-          <a class="story" href={cemosis + "news/" + item.slug + "/"}>
-            <time datetime={item.date}>
-              {new Date(item.date).toLocaleDateString(lang, {
-                dateStyle: "long",
-                timeZone: "UTC",
-              })}
-            </time>
-            <strong>{item[lang]}</strong>
-            <span>↗</span>
-          </a>
-        ))}
-      </section>
+      <News lang={lang} />
       <Publications lang={lang} />
       <section id="contact">
         <div class="wrap block split">

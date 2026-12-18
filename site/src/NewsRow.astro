@@ -1,0 +1,50 @@
+---
+import type news from "./data/news.json";
+interface Props {
+  item: (typeof news)[number];
+  lang: "fr" | "en";
+}
+const { item, lang } = Astro.props;
+const fr = lang === "fr";
+const today = new Date().toLocaleDateString("sv-SE", {
+  timeZone: "Europe/Paris",
+});
+---
+
+<a class="story" href={item[lang].url}>
+  <div class="origin">
+    <span>{item.source === "GitHub" ? "Feel++ · GitHub" : item.source}</span>
+    {item.date && (
+      <time datetime={item.date}>
+        {item.date > today && (fr ? "À venir · " : "Upcoming · ")}
+        {new Date(item.date).toLocaleDateString(lang, {
+          dateStyle: "long",
+          timeZone: "UTC",
+        })}
+      </time>
+    )}
+  </div>
+  <strong>{item[lang].title}</strong>
+  <span aria-hidden="true">↗</span>
+</a>
+<style>
+  .origin {
+    display: grid;
+    gap: 4px;
+  }
+  .origin span {
+    font-weight: 650;
+    font-size: 14px;
+  }
+  .story strong {
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 760px) {
+    .origin {
+      grid-column: 1/-1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+    }
+  }
+</style>
