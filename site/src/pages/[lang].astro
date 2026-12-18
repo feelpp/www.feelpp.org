@@ -2,6 +2,7 @@
 import "@fontsource-variable/manrope/index.css";
 import "@fontsource-variable/inter/index.css";
 import "../site.css";
+import Publications from "../Publications.astro";
 import Gallery from "../Gallery.astro";
 import { news } from "../news";
 
@@ -62,6 +63,7 @@ const latest = fr ? "Actualités" : "News";
           <a href="#films">{fr ? "Vidéos" : "Videos"}</a>
           <a href="#start">{fr ? "Démarrer" : "Get started"}</a>
           <a href="#news">{latest}</a>
+          <a href="#publications">Publications</a>
           <a href={docs}>Documentation ↗</a>
         </nav>
         <a
@@ -505,6 +507,7 @@ const latest = fr ? "Actualités" : "News";
           </a>
         ))}
       </section>
+      <Publications lang={lang} />
       <section id="contact">
         <div class="wrap block split">
           <div>

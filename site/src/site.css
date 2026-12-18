@@ -89,7 +89,7 @@ footer .wrap {
   margin-right: auto;
 }
 nav {
-  gap: clamp(18px, 2.6vw, 46px);
+  gap: clamp(14px, 1.65vw, 30px);
   margin-right: auto;
 }
 nav a:hover,
@@ -361,7 +361,7 @@ small {
     bottom: 4%;
   }
 }
-@media (max-width: 920px) {
+@media (max-width: 1020px) {
   .bar {
     height: 70px;
   }

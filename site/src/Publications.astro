@@ -1,0 +1,283 @@
+---
+import { items, harvested } from "./data/publications.json";
+interface Props {
+  lang: "fr" | "en";
+}
+const { lang } = Astro.props;
+const fr = lang === "fr";
+const labels: Record<string, string> = {
+  ART: fr ? "Article de revue" : "Journal article",
+  COMM: fr ? "Communication" : "Conference paper",
+  POSTER: "Poster",
+  THESE: fr ? "Thèse" : "Thesis",
+  HDR: "HDR",
+  COUV: fr ? "Chapitre" : "Book chapter",
+  SOFTWARE: fr ? "Logiciel" : "Software",
+  REPORT: fr ? "Rapport" : "Report",
+  UNDEFINED: fr ? "Prépublication" : "Preprint",
+};
+const years = [...new Set(items.map((item) => item.date.slice(0, 4)))];
+const types = [...new Set(items.map((item) => item.type))];
+const updated = new Date(harvested).toLocaleDateString(lang, {
+  dateStyle: "long",
+  timeZone: "Europe/Paris",
+});
+const limit = 4;
+const all = fr
+  ? "Explorer les " + items.length + " références"
+  : "Browse all " + items.length + " records";
+const related: Record<string, [string, string]> = {
+  "hal-05845796": ["cities", "Ktirio"],
+  "hal-05106849": ["films", "Eye2Brain"],
+  "hal-03786695": ["magnet", "HiFiMagnet"],
+  "hal-05586451": ["life", fr ? "Micro-nageurs" : "Microswimmers"],
+};
+---
+
+<section id="publications" class="block" aria-labelledby="publication-title">
+  <div class="wrap">
+    <p class="label">HAL · FEEL</p>
+    <div class="heading">
+      <h2 id="publication-title">Publications</h2>
+      <a class="link" href="https://hal.science/FEEL">
+        {fr ? "Collection HAL" : "HAL collection"} ↗
+      </a>
+    </div>
+    <p class="stamp">
+      {fr ? "Mise à jour du" : "Updated"} {updated}
+    </p>
+    <button
+      hidden
+      class="toggle"
+      aria-expanded="false"
+      aria-controls="filters references"
+      data-all={all}
+      data-less={fr ? "Afficher les plus récentes" : "Show latest only"}
+    >
+      {all}
+    </button>
+    <div id="filters" hidden>
+      <input
+        type="search"
+        aria-label={fr ? "Rechercher une publication" : "Search publications"}
+        placeholder={
+          fr ? "Titre, auteur, revue, DOI…" : "Title, author, journal, DOI…"
+        }
+      />
+      <select aria-label={fr ? "Année" : "Year"}>
+        <option value="">{fr ? "Toutes les années" : "All years"}</option>
+        {years.map((year) => (
+          <option>{year}</option>
+        ))}
+      </select>
+      <select aria-label="Type">
+        <option value="">{fr ? "Tous les types" : "All types"}</option>
+        {types.map((type) => (
+          <option value={type}>{labels[type] ?? type}</option>
+        ))}
+      </select>
+      <output aria-live="polite"></output>
+    </div>
+    <div id="references">
+      {items.map((item, index) => (
+        <div
+          class="paper"
+          hidden={index >= limit}
+          data-type={item.type}
+          data-year={item.date.slice(0, 4)}
+        >
+          <div class="meta">
+            <time datetime={item.date}>{item.date.slice(0, 4)}</time>{" "}
+            {labels[item.type] ?? item.type}
+          </div>
+          <div class="citation">
+            <h3>
+              <a href={"https://hal.science/" + item.id}>{item[lang]}&nbsp;↗</a>
+            </h3>
+            <p>{item.authors.join(", ")}</p>
+            {item.venue && (
+              <p>
+                <i>{item.venue}</i>
+              </p>
+            )}
+            {item.doi && (
+              <a class="link" href={"https://doi.org/" + item.doi}>
+                DOI {item.doi} ↗
+              </a>
+            )}
+            {related[item.id] && (
+              <a class="link" href={"#" + related[item.id][0]}>
+                {related[item.id][1]} →
+              </a>
+            )}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<script>
+  const section = document.querySelector("#publications")!;
+  const button = section.querySelector("button")!;
+  const filters = section.querySelector<HTMLElement>("#filters")!;
+  const search = section.querySelector("input")!;
+  const [year, type] = section.querySelectorAll("select");
+  const output = section.querySelector("output")!;
+  const normalize = (s: string) =>
+    s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+  const papers = Array.from(
+    section.querySelectorAll<HTMLElement>(".paper"),
+    (node) => ({
+      node,
+      text: normalize(node.textContent ?? ""),
+      recent: !node.hidden,
+    }),
+  );
+  function update() {
+    const term = normalize(search.value.trim());
+    let count = 0;
+    for (const { node, text, recent } of papers) {
+      node.hidden = filters.hidden
+        ? !recent
+        : !(
+            text.includes(term) &&
+            (!year.value || year.value === node.dataset.year) &&
+            (!type.value || type.value === node.dataset.type)
+          );
+      if (!node.hidden) count++;
+    }
+    output.value = count + " / " + papers.length;
+  }
+  button.hidden = false;
+  button.onclick = () => {
+    filters.hidden = !filters.hidden;
+    button.setAttribute("aria-expanded", String(!filters.hidden));
+    button.textContent = filters.hidden
+      ? button.dataset.all!
+      : button.dataset.less!;
+    update();
+    if (!filters.hidden) search.focus();
+  };
+  filters.addEventListener("input", update);
+</script>
+<style>
+  #publications {
+    background: #f1f7fa;
+  }
+  .heading,
+  .toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .heading a {
+    margin-top: 14px;
+  }
+  .stamp,
+  .meta,
+  .citation p,
+  output {
+    color: #495b72;
+    font-size: 15px;
+  }
+  .stamp {
+    margin-top: 12px;
+  }
+  .toggle {
+    border-radius: 8px;
+    color: white;
+    background: var(--blue);
+    font-weight: 600;
+    padding: 11px 16px;
+    margin: 22px 0;
+  }
+  .toggle::after {
+    content: "+";
+    font-size: 20px;
+    line-height: 1;
+  }
+  .toggle[aria-expanded="true"]::after {
+    content: "−";
+  }
+  .toggle:hover {
+    background: var(--ink);
+  }
+  #filters,
+  .paper {
+    display: grid;
+    align-items: baseline;
+    gap: 18px;
+  }
+  #filters {
+    grid-template-columns: 1fr auto auto auto;
+    margin-bottom: 24px;
+  }
+  input,
+  select {
+    min-width: 0;
+    background: white;
+    color: var(--ink);
+    font: inherit;
+    padding: 10px;
+    border: 1px solid #72859c;
+    border-radius: 6px;
+  }
+  .paper {
+    grid-template-columns: 20% 1fr;
+    border-top: 1px solid #cad6e1;
+    padding: 24px 0;
+    gap: 3%;
+    overflow-wrap: anywhere;
+  }
+  .meta time {
+    display: block;
+    color: var(--blue);
+    font-weight: 700;
+  }
+  .citation h3 {
+    margin: 0 0 8px;
+    font-size: clamp(18px, 1.5vw, 23px);
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+  }
+  .citation h3 a:hover {
+    color: var(--blue);
+  }
+  .citation .link {
+    display: inline-block;
+    font-size: 14px;
+    margin: 8px 18px 0 0;
+  }
+  .citation i {
+    display: inline;
+    background: none;
+    width: auto;
+    height: auto;
+  }
+  @media (max-width: 850px) {
+    #filters {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+    input,
+    output {
+      grid-column: 1/-1;
+    }
+    .paper {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .meta time {
+      display: inline;
+      margin-right: 12px;
+    }
+    select {
+      font-size: 14px;
+    }
+  }
+  [hidden] {
+    display: none !important;
+  }
+</style>

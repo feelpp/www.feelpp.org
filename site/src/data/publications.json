@@ -1,0 +1,1481 @@
+{
+  "query": "collCode_s:FEEL",
+  "harvested": "2026-12-18T04:07:50.663861+00:00",
+  "items": [
+    {
+      "id": "hal-05845796",
+      "version": 1,
+      "date": "2026-06-26",
+      "fr": "Une approche en couches de la reproductibilité pour les applications de calcul haute performance : le cas de Feel++ et Ktirio Urban Buildings",
+      "en": "Layered Reproducibility for High-Performance Computing Applications: The Feel++ and Ktirio Urban Buildings Case Study",
+      "authors": [
+        "Javier Cladellas",
+        "Vincent Chabannes",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COMM",
+      "venue": "1st Workshop in Sustainable Practices for Reproducibility in HPC (REPRO-HPC 2026), at ISC High Performance 2026",
+      "doi": "10.65590/conferences.v1i1.2"
+    },
+    {
+      "id": "hal-05586451",
+      "version": 1,
+      "date": "2026-04-09",
+      "fr": "Hydrodynamics of Confined Swimming: From viscous flow to laminar regime",
+      "en": "Hydrodynamics of Confined Swimming: From viscous flow to laminar regime",
+      "authors": [
+        "Bruno Ventéjou",
+        "Thibaut Métivet",
+        "Aurélie Dupont",
+        "Philippe Peyla"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-05143191",
+      "version": 1,
+      "date": "2025-07-03",
+      "fr": "COMBINED GALERKIN AND REGRESSION BASED ALGORITHM FOR PARAMETER DEPENDANT PDE'S",
+      "en": "COMBINED GALERKIN AND REGRESSION BASED ALGORITHM FOR PARAMETER DEPENDANT PDE'S",
+      "authors": [
+        "Hassan Ballout",
+        "Yvon Maday",
+        "Christophe Prud'Homme"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-05106849",
+      "version": 1,
+      "date": "2025-06-13",
+      "fr": "A 3D geometrical model and meshing procedures for the human eyeball",
+      "en": "A 3D geometrical model and meshing procedures for the human eyeball",
+      "authors": [
+        "Vincent Chabannes",
+        "Christophe Prud'Homme",
+        "Thomas Saigre",
+        "Sala Lorenzo",
+        "Marcela Szopos",
+        "Christophe Trophime"
+      ],
+      "type": "SOFTWARE",
+      "venue": "",
+      "doi": "10.5281/zenodo.13829740"
+    },
+    {
+      "id": "hal-05109537",
+      "version": 1,
+      "date": "2025-05-27",
+      "fr": "A Numerical Framework for Pollutant Transport in Shallow‐Water Flows: Application to the Niger River in Bamako",
+      "en": "A Numerical Framework for Pollutant Transport in Shallow‐Water Flows: Application to the Niger River in Bamako",
+      "authors": [
+        "Abdoulaye Samaké",
+        "Mahamadou Alassane",
+        "Amadou Mahamane"
+      ],
+      "type": "ART",
+      "venue": "Journal of Applied Mathematics",
+      "doi": "10.1155/jama/6702536"
+    },
+    {
+      "id": "hal-05072761",
+      "version": 1,
+      "date": "2025-05-04",
+      "fr": "Effect of Cooling of the Ocular Surface on Endothelial Cell Sedimentation in Cell Injection Therapy: Insights from Computational Fluid Dynamics",
+      "en": "Effect of Cooling of the Ocular Surface on Endothelial Cell Sedimentation in Cell Injection Therapy: Insights from Computational Fluid Dynamics",
+      "authors": [
+        "Thomas Saigre",
+        "Vincent Chabannes",
+        "Giovanna Guidoboni",
+        "Christophe Prud'Homme",
+        "Marcela Szopos",
+        "Sangly P Srinivas"
+      ],
+      "type": "POSTER",
+      "venue": "ARVO 2025",
+      "doi": ""
+    },
+    {
+      "id": "hal-04702713",
+      "version": 3,
+      "date": "2025-04-03",
+      "fr": "Universal Scaling Laws for a Generic Swimmer Model",
+      "en": "Universal Scaling Laws for a Generic Swimmer Model",
+      "authors": [
+        "Bruno Ventéjou",
+        "Thibaut Métivet",
+        "Aurélie Dupont",
+        "Philippe Peyla"
+      ],
+      "type": "ART",
+      "venue": "Physical Review Letters",
+      "doi": "10.1103/PhysRevLett.134.134002"
+    },
+    {
+      "id": "hal-04628481",
+      "version": 1,
+      "date": "2024-07-03",
+      "fr": "Nonlinear compressive reduced basis approximation for multi-parameter elliptic problem",
+      "en": "Nonlinear compressive reduced basis approximation for multi-parameter elliptic problem",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Yvon Maday",
+        "Hassan Ballout"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-04558924",
+      "version": 1,
+      "date": "2024-06-24",
+      "fr": "A coupled fluid-dynamics-heat transfer model for 3D simulations of the aqueous humor flow in the human eye",
+      "en": "A coupled fluid-dynamics-heat transfer model for 3D simulations of the aqueous humor flow in the human eye",
+      "authors": [
+        "Thomas Saigre",
+        "Christophe Prud'Homme",
+        "Marcela Szopos",
+        "Vincent Chabannes"
+      ],
+      "type": "COMM",
+      "venue": "CMBE24",
+      "doi": ""
+    },
+    {
+      "id": "hal-04220944",
+      "version": 1,
+      "date": "2023-09-11",
+      "fr": "2D axisymmetric modeling of the HTS Insert Nougat in a background magnetic field generated by resistive magnet.",
+      "en": "2D axisymmetric modeling of the HTS Insert Nougat in a background magnetic field generated by resistive magnet.",
+      "authors": [
+        "Jeremie Muzet",
+        "Vincent Chabannes",
+        "Christophe Prud'Homme",
+        "Christophe Trophime",
+        "Xavier Chaud"
+      ],
+      "type": "POSTER",
+      "venue": "International Conference on Magnet Technology (MT-28)",
+      "doi": ""
+    },
+    {
+      "id": "hal-04220904",
+      "version": 1,
+      "date": "2023-09-11",
+      "fr": "MagnetDB a platform for the simulation of High Field Magnet",
+      "en": "MagnetDB a platform for the simulation of High Field Magnet",
+      "authors": [
+        "Christophe Trophime",
+        "Jeremie Muzet",
+        "Debray Francois",
+        "Christophe Prud'Homme",
+        "Vincent Chabannes"
+      ],
+      "type": "COMM",
+      "venue": "MT28 International Conference on Magnet Technologies",
+      "doi": ""
+    },
+    {
+      "id": "hal-04073316",
+      "version": 1,
+      "date": "2023-01-06",
+      "fr": "A HDG Method for Elliptic Problems with Integral Boundary Condition: Theory and Applications",
+      "en": "A HDG Method for Elliptic Problems with Integral Boundary Condition: Theory and Applications",
+      "authors": [
+        "Silvia Bertoluzza",
+        "Giovanna Guidoboni",
+        "Romain Hild",
+        "Daniele Prada",
+        "Christophe Prud'Homme",
+        "Riccardo Sacco",
+        "Lorenzo Sala",
+        "Marcela Szopos"
+      ],
+      "type": "ART",
+      "venue": "Journal of Scientific Computing",
+      "doi": "10.1007/s10915-023-02109-5"
+    },
+    {
+      "id": "hal-03786695",
+      "version": 1,
+      "date": "2022-09-19",
+      "fr": "HiFiMagnet : a toolchain for the design and simulation of High Field Magnets",
+      "en": "HiFiMagnet : a toolchain for the design and simulation of High Field Magnets",
+      "authors": [
+        "Christophe Trophime",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COMM",
+      "venue": "EMFL Days 20222",
+      "doi": ""
+    },
+    {
+      "id": "hal-03690050",
+      "version": 1,
+      "date": "2022-06-07",
+      "fr": "Presentation au workshop Challenges and progress in computational science and engineering: from industry 4.0 to sustainable development Eccomas 2022 06 June 2022",
+      "en": "HiFiMagnet a toolchain for the design and simulation of high field magnets",
+      "authors": [
+        "Christophe Trophime",
+        "Vincent Chabannes",
+        "Christophe Prud'Homme",
+        "Romain Hild",
+        "Francois Debray"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-03538754",
+      "version": 1,
+      "date": "2022-01-21",
+      "fr": "Reinforcement learning with function approximation for 3-spheres swimmer",
+      "en": "Reinforcement learning with function approximation for 3-spheres swimmer",
+      "authors": [
+        "Luca Berti",
+        "Zakarya El Khiyati",
+        "Youssef Essousy",
+        "Christophe Prud'Homme",
+        "Laetitia Giraldi"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-03123856",
+      "version": 1,
+      "date": "2021",
+      "fr": "Uncertainty propagation and sensitivity analysis: results from the Ocular Mathematical Virtual Simulator",
+      "en": "Uncertainty propagation and sensitivity analysis: results from the Ocular Mathematical Virtual Simulator",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Lorenzo Sala",
+        "Marcela Szopos"
+      ],
+      "type": "ART",
+      "venue": "Mathematical Biosciences and Engineering",
+      "doi": "10.3934/mbe.2021105"
+    },
+    {
+      "id": "hal-02369286",
+      "version": 1,
+      "date": "2019-11-18",
+      "fr": "Coupled physics solvers for analysing the magneto‐thermal behaviour of a permanent magnet synchronous machines",
+      "en": "Coupled physics solvers for analysing the magneto‐thermal behaviour of a permanent magnet synchronous machines",
+      "authors": [
+        "A. Lotfi",
+        "D. Marcsa",
+        "Z. Horvath",
+        "Christophe Prud'Homme",
+        "Vincent Chabannes"
+      ],
+      "type": "ART",
+      "venue": "PAMM",
+      "doi": "10.1002/pamm.201900261"
+    },
+    {
+      "id": "tel-02284233",
+      "version": 2,
+      "date": "2019-09-27",
+      "fr": "Modélisation mathématique et simulation de flux sanguins oculaires et leur interactions",
+      "en": "Mathematical modelling and simulation of ocular blood flows and their interactions",
+      "authors": [
+        "Lorenzo Sala"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/ad2a38e2z3863z43d7z8476z8db430ce1139"
+    },
+    {
+      "id": "hal-02301423",
+      "version": 1,
+      "date": "2019-02",
+      "fr": "The Direct Robin Boundary Value Parabolic System of Time-Resolved Diffuse Optical Tomography with Fluorescence",
+      "en": "The Direct Robin Boundary Value Parabolic System of Time-Resolved Diffuse Optical Tomography with Fluorescence",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Zakaria Belhachmi",
+        "Guillaume Dollé",
+        "Murielle Torregrossa"
+      ],
+      "type": "ART",
+      "venue": "Journal of Mathematical Study",
+      "doi": "10.4208/jms.v52n3.19.07"
+    },
+    {
+      "id": "hal-03901634",
+      "version": 1,
+      "date": "2019",
+      "fr": "A web-based interface for ocular hemodynamics and biomechanics analysis via the Ocular Mathematical Virtual Simulator",
+      "en": "A web-based interface for ocular hemodynamics and biomechanics analysis via the Ocular Mathematical Virtual Simulator",
+      "authors": [
+        "Lorenzo Sala",
+        "Giovanna Guidoboni",
+        "C. Prud’homme",
+        "Marcela Szopos",
+        "Alice Chandra Verticchio Vercellin",
+        "Brent Siesky",
+        "Alon Harris"
+      ],
+      "type": "COMM",
+      "venue": "ARVO",
+      "doi": ""
+    },
+    {
+      "id": "hal-02298705",
+      "version": 1,
+      "date": "2019",
+      "fr": "Biofluid modeling of the coupled eye-brain system and insights into simulated microgravity conditions",
+      "en": "Biofluid modeling of the coupled eye-brain system and insights into simulated microgravity conditions",
+      "authors": [
+        "Fabrizia Salerni",
+        "Rodolfo Repetto",
+        "Alon Harris",
+        "Peter Pinsky",
+        "Christophe Prud'Homme",
+        "Marcela Szopos",
+        "Giovanna Guidoboni"
+      ],
+      "type": "ART",
+      "venue": "PLoS ONE",
+      "doi": "10.1371/journal.pone.0216012"
+    },
+    {
+      "id": "hal-01939392",
+      "version": 1,
+      "date": "2018-10-01",
+      "fr": "Towards a better Monitoring and Control System: Integrating Modeling Toolchain",
+      "en": "Towards a better Monitoring and Control System: Integrating Modeling Toolchain",
+      "authors": [
+        "Christophe Trophime",
+        "Cédric Grandclement",
+        "Olivier Jay",
+        "Christophe Prud'Homme",
+        "Guillaume Dollé",
+        "Romain Hild"
+      ],
+      "type": "POSTER",
+      "venue": "EMFL Days",
+      "doi": ""
+    },
+    {
+      "id": "hal-01865602",
+      "version": 1,
+      "date": "2018-10",
+      "fr": "High-order finite-element framework for the efficient simulation of multifluid flows",
+      "en": "High-order finite-element framework for the efficient simulation of multifluid flows",
+      "authors": [
+        "Thibaut Métivet",
+        "Vincent Chabannes",
+        "Mourad Ismail",
+        "Christophe Prud'Homme"
+      ],
+      "type": "ART",
+      "venue": "Mathematics",
+      "doi": "10.3390/math6100203"
+    },
+    {
+      "id": "tel-01875748",
+      "version": 2,
+      "date": "2018-09-24",
+      "fr": "Tomographie optique diffuse et de fluorescence pour la détection de tumeurs",
+      "en": "Diffuse optical tomography and fluorescence for tumour detection",
+      "authors": [
+        "Guillaume Dollé"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/e6d9ecb2z4841z4e02z9292ze547de1c21f1"
+    },
+    {
+      "id": "tel-01869098",
+      "version": 3,
+      "date": "2018-09-13",
+      "fr": "La méthode des bases réduites appliquées à des simulations d'aérothermie",
+      "en": "The Reduced basis method applied to aerothermal simulations",
+      "authors": [
+        "Jean-Baptiste Wahl"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/e61cfcd7ze0ecz4d8fz93ddz411941081b9c"
+    },
+    {
+      "id": "hal-02114295",
+      "version": 1,
+      "date": "2018-09-01",
+      "fr": "Ocular mathematical virtual simulator: A hemodynamical and biomechanical study towards clinical applications",
+      "en": "Ocular mathematical virtual simulator: A hemodynamical and biomechanical study towards clinical applications",
+      "authors": [
+        "Lorenzo Sala",
+        "Christophe Prud'Homme",
+        "Giovanna Guidoboni",
+        "Marcela Szopos"
+      ],
+      "type": "ART",
+      "venue": "Journal of Coupled Systems and Multiscale Dynamics",
+      "doi": "10.1166/jcsmd.2018.1165"
+    },
+    {
+      "id": "hal-01803943",
+      "version": 1,
+      "date": "2018-05-28",
+      "fr": "Optimization and control of magnetic high fields",
+      "en": "Optimization and control of magnetic high fields",
+      "authors": [
+        "Romain Hild",
+        "Christophe Prud'Homme",
+        "Christophe Trophime"
+      ],
+      "type": "COMM",
+      "venue": "Canum 2018",
+      "doi": ""
+    },
+    {
+      "id": "hal-01798865",
+      "version": 1,
+      "date": "2018-05-28",
+      "fr": "Unconditionally stable operator splitting method for a multiscale application in ophthalmology",
+      "en": "Unconditionally stable operator splitting method for a multiscale application in ophthalmology",
+      "authors": [
+        "Giovanna Guidoboni",
+        "Christophe Prud'Homme",
+        "Lorenzo Sala",
+        "Marcela Szopos"
+      ],
+      "type": "POSTER",
+      "venue": "44e Congrès National d'Analyse Numérique",
+      "doi": ""
+    },
+    {
+      "id": "hal-01694694",
+      "version": 1,
+      "date": "2018-04-09",
+      "fr": "Hemodynamic forces tune the arrest, adhesion and extravasation of circulating tumor cells",
+      "en": "Hemodynamic forces tune the arrest, adhesion and extravasation of circulating tumor cells",
+      "authors": [
+        "Gautier Follain",
+        "Nael Osmani",
+        "Sofia Azevedo",
+        "Guillaume Allio",
+        "Luc Mercier",
+        "Matthia Karreman",
+        "Gergely Solecki",
+        "Maria Jesus Garcia-Leon",
+        "Olivier Lefebvre",
+        "Nina Fekonja",
+        "Claudia Hille",
+        "Vincent Chabannes",
+        "Guillaume Dollé",
+        "Thibaut Métivet",
+        "François Der Hovsepian",
+        "Christophe Prud'Homme",
+        "Angélique Pichot",
+        "Nicodème Paul",
+        "Raphaël Carapito",
+        "Siamak Bahram",
+        "Bernhard Ruthensteiner",
+        "André Kemmling",
+        "Susanne Siemonsen",
+        "Tanja Schneider",
+        "Jens Fiehler",
+        "Markus Glatzel",
+        "Frank Winkler",
+        "Yannick Schwab",
+        "Klaus Pantel",
+        "Sebastien Harlepp",
+        "Jacky G Goetz"
+      ],
+      "type": "ART",
+      "venue": "Developmental Cell",
+      "doi": "10.1016/j.devcel.2018.02.015"
+    },
+    {
+      "id": "tel-01646867",
+      "version": 1,
+      "date": "2017-12-01",
+      "fr": "Mathematical modeling, analysis and simulations for fluid mechanics and their relevance to in silico medicine",
+      "en": "Mathematical modeling, analysis and simulations for fluid mechanics and their relevance to in silico medicine",
+      "authors": [
+        "Marcela Szopos"
+      ],
+      "type": "HDR",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-01584931",
+      "version": 1,
+      "date": "2017-08-28",
+      "fr": "Towards real time computation of 3D magnetic field in parametrized Polyhelix magnets using a reduced basis Biot-Savart model",
+      "en": "Towards real time computation of 3D magnetic field in parametrized Polyhelix magnets using a reduced basis Biot-Savart model",
+      "authors": [
+        "Cécile Daversin - Catty",
+        "Romain Hild",
+        "Christophe Prud'Homme",
+        "Christophe Trophime"
+      ],
+      "type": "POSTER",
+      "venue": "25th International Conference on Magnet Technology",
+      "doi": ""
+    },
+    {
+      "id": "hal-01588678",
+      "version": 2,
+      "date": "2017-08-27",
+      "fr": "Comparative study between in-situ measurements and a 3D efficient model for the computation of magnetic fields in High Field Polyhelix magnets",
+      "en": "Comparative study between in-situ measurements and a 3D efficient model for the computation of magnetic fields in High Field Polyhelix magnets",
+      "authors": [
+        "Cécile Daversin",
+        "Francois Debray",
+        "Jean Dumas",
+        "Romain Hild",
+        "Christophe Prud'Homme",
+        "Philippe Sala",
+        "Christophe Trophime"
+      ],
+      "type": "POSTER",
+      "venue": "25th International Conference on Magnet Technology (MT25)",
+      "doi": ""
+    },
+    {
+      "id": "hal-01479209",
+      "version": 1,
+      "date": "2017-05-07",
+      "fr": "Patient-specific virtual simulator of tissue perfusion in the lamina cribrosa.",
+      "en": "Patient-specific virtual simulator of tissue perfusion in the lamina cribrosa.",
+      "authors": [
+        "Lorenzo Sala",
+        "Christophe Prud'Homme",
+        "Daniele Prada",
+        "Fabrizia Salerni",
+        "Christophe Trophime",
+        "Vincent Chabannes",
+        "Marcela Szopos",
+        "Rodolfo Repetto",
+        "Silvia Bertoluzza",
+        "Riccardo Sacco",
+        "Alon Harris",
+        "Giovanna Guidoboni"
+      ],
+      "type": "COMM",
+      "venue": "Annual Meeting of Association for Research in Vision and Ophthalmology (ARVO)",
+      "doi": ""
+    },
+    {
+      "id": "hal-01429685",
+      "version": 2,
+      "date": "2017-04-10",
+      "fr": "High order finite element simulations for fluid dynamics validated by experimental data from the fda benchmark nozzle model",
+      "en": "High order finite element simulations for fluid dynamics validated by experimental data from the fda benchmark nozzle model",
+      "authors": [
+        "Vincent Chabannes",
+        "Christophe Prud'Homme",
+        "Marcela Szopos",
+        "Ranine Tarabay"
+      ],
+      "type": "COMM",
+      "venue": "5th International Conference on Computational and Mathematical Biomedical Engineering - CMBE2017",
+      "doi": ""
+    },
+    {
+      "id": "hal-01332437",
+      "version": 1,
+      "date": "2017",
+      "fr": "Simultaneous empirical interpolation and reduced basis method. Application to non-linear multi-physics problem",
+      "en": "Simultaneous empirical interpolation and reduced basis method. Application to non-linear multi-physics problem",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COUV",
+      "venue": "",
+      "doi": "10.1007/978-3-319-58786-8"
+    },
+    {
+      "id": "hal-01258643",
+      "version": 2,
+      "date": "2016-12",
+      "fr": "Mathematical modeling and numerical simulation of a bioreactor landfill using Feel++",
+      "en": "Mathematical modeling and numerical simulation of a bioreactor landfill using Feel++",
+      "authors": [
+        "Guillaume Dollé",
+        "O Duran",
+        "Nelson Feyeux",
+        "Emmanuel Frénod",
+        "Matteo Giacomini",
+        "Christophe Prud'Homme"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings and Surveys",
+      "doi": "10.1051/proc/201655083"
+    },
+    {
+      "id": "tel-01364010",
+      "version": 2,
+      "date": "2016-09-26",
+      "fr": "Simulations des écoulements sanguins dans des réseaux vasculaires complexes",
+      "en": "Modeling of blood flow in real vascular networks",
+      "authors": [
+        "Ranine Tarabay"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/dab7c2c1zb444z4c81zbf0bzd258ce2ea33b"
+    },
+    {
+      "id": "tel-01361722",
+      "version": 2,
+      "date": "2016-09-19",
+      "fr": "Bases réduites pour des problèmes multi-physiques non-linéaires de grande taille : application au design d'aimants à haut champ",
+      "en": "Reduced basis method applied to large non-linear multi-physics problems : application to high field magnets design",
+      "authors": [
+        "Cécile Daversin - Catty"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/0b201363zb3d0z42c5zadb6z8276237f17e2"
+    },
+    {
+      "id": "hal-01066606",
+      "version": 1,
+      "date": "2016-07",
+      "fr": "Substructuring Preconditioners for h-p Mortar FEM",
+      "en": "Substructuring Preconditioners for h-p Mortar FEM",
+      "authors": [
+        "Silvia Bertoluzza",
+        "Micol Pennacchio",
+        "Christophe Prud'Homme",
+        "Abdoulaye Samake"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Mathematical Modelling and Numerical Analysis",
+      "doi": "10.1051/m2an/2015065"
+    },
+    {
+      "id": "hal-01220807",
+      "version": 1,
+      "date": "2016-06-01",
+      "fr": "Full 3D MultiPhysics Model of High Field PolyHelices Magnets",
+      "en": "Full 3D MultiPhysics Model of High Field PolyHelices Magnets",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prudhomme",
+        "Christophe Trophime"
+      ],
+      "type": "ART",
+      "venue": "IEEE Transactions on Applied Superconductivity",
+      "doi": "10.1109/TASC.2016.2516241"
+    },
+    {
+      "id": "hal-01472890",
+      "version": 1,
+      "date": "2016",
+      "fr": "From real MRA to virtual MRA: Towards an open-source framework",
+      "en": "From real MRA to virtual MRA: Towards an open-source framework",
+      "authors": [
+        "Nicolas Passat",
+        "Stéphanie Salmon",
+        "Jean-Paul Armspach",
+        "Benoît Naegel",
+        "Christophe Prud'Homme",
+        "Hugues Talbot",
+        "Alexandre Fortin",
+        "Simon Garnotel",
+        "Odyssée Merveille",
+        "Olivia Miraucourt",
+        "Ranine Tarabay",
+        "Vincent Chabannes",
+        "Alice Dufour",
+        "Anna Jezierska",
+        "Olivier Balédent",
+        "Emmanuel Durand",
+        "Laurent Najman",
+        "Marcela Szopos",
+        "Alexandre Ancel",
+        "Joseph Baruthio",
+        "Maya Delbany",
+        "Sidy Fall",
+        "Gwenael Pagé",
+        "Olivier Génevaux",
+        "Mourad Ismail",
+        "Paulo Loureiro de Sousa",
+        "Marc Thiriet",
+        "Julien Jomier"
+      ],
+      "type": "COMM",
+      "venue": "Medical Image Computing and Computer-Assisted Intervention (MICCAI)",
+      "doi": "10.1007/978-3-319-46726-9_39"
+    },
+    {
+      "id": "hal-01223120",
+      "version": 1,
+      "date": "2015-10-29",
+      "fr": "From medical imaging to numerical simulations",
+      "en": "From medical imaging to numerical simulations",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Vincent Chabannes",
+        "Marcela Szopos",
+        "Alexandre Ancel",
+        "Julien Jomier"
+      ],
+      "type": "COMM",
+      "venue": "Advanced technologies and treatments for Glaucoma",
+      "doi": ""
+    },
+    {
+      "id": "hal-01219066",
+      "version": 1,
+      "date": "2015-10-18",
+      "fr": "Full 3D MultiPhysics Model of High Field PolyHelices Magnets",
+      "en": "Full 3D MultiPhysics Model of High Field PolyHelices Magnets",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme",
+        "Christophe Trophime"
+      ],
+      "type": "POSTER",
+      "venue": "International Conference on Magnet Technology",
+      "doi": ""
+    },
+    {
+      "id": "hal-01219063",
+      "version": 1,
+      "date": "2015-10-13",
+      "fr": "Simultaneous Empirical Interpolation and Reduced Basis method for non-linear problems",
+      "en": "Simultaneous Empirical Interpolation and Reduced Basis method for non-linear problems",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COMM",
+      "venue": "MoRePaS2015",
+      "doi": ""
+    },
+    {
+      "id": "hal-01219061",
+      "version": 1,
+      "date": "2015-10-13",
+      "fr": "Reduced Basis method applied to large scale non linear multiphysics problems",
+      "en": "Reduced Basis method applied to large scale non linear multiphysics problems",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme",
+        "Christophe Trophime"
+      ],
+      "type": "POSTER",
+      "venue": "MoRePaS2015",
+      "doi": ""
+    },
+    {
+      "id": "hal-01217935",
+      "version": 1,
+      "date": "2015-10-12",
+      "fr": "Méthode de Réduction d'Ordre et Simulations Aerothermiques",
+      "en": "Méthode de Réduction d'Ordre et Simulations Aerothermiques",
+      "authors": [
+        "Jean-Baptiste Wahl",
+        "Christophe Prud'Homme",
+        "Yannick Hoarau"
+      ],
+      "type": "POSTER",
+      "venue": "Journée doctorale",
+      "doi": ""
+    },
+    {
+      "id": "hal-01223427",
+      "version": 1,
+      "date": "2015-07-20",
+      "fr": "Hydromorpho : un modèle couplé pour les équations de Stokes/Exner et des résultats numériques avec Feel++",
+      "en": "Hydromorpho: A coupled model for unsteady Stokes/Exner equations and numerical results with Feel++ library",
+      "authors": [
+        "Nora Aïssiouene",
+        "Tarik Amtout",
+        "Matthieu Brachet",
+        "Emmanuel Frénod",
+        "Romain Hild",
+        "Antoine Rousseau",
+        "Stéphanie Salmon"
+      ],
+      "type": "COMM",
+      "venue": "CEMRACS 2015",
+      "doi": ""
+    },
+    {
+      "id": "hal-01222281",
+      "version": 1,
+      "date": "2015-07-20",
+      "fr": "Phantom project",
+      "en": "Phantom project",
+      "authors": [
+        "Alexandre Ancel",
+        "Alexandre Fortin",
+        "Simon Garnotel",
+        "Olivia Miraucourt",
+        "Stéphanie Salmon",
+        "Ranine Tarabay"
+      ],
+      "type": "COMM",
+      "venue": "CEMRACS 2015",
+      "doi": ""
+    },
+    {
+      "id": "hal-01222253",
+      "version": 1,
+      "date": "2015-07-20",
+      "fr": "SiViBiR++ projet: Simulation d'un bioréacteur virtuel avec la librairie Feel++",
+      "en": "SiViBiR++ project: Simulation of a Virtual Bioreactor Landfill using Feel++",
+      "authors": [
+        "Guillaume Dollé",
+        "Omar Duran",
+        "Nelson Feyeux",
+        "Emmanuel Frénod",
+        "Matteo Giacomini"
+      ],
+      "type": "COMM",
+      "venue": "CEMRACS 2015",
+      "doi": ""
+    },
+    {
+      "id": "hal-01222369",
+      "version": 1,
+      "date": "2015-06-30",
+      "fr": "Le couplage visualisation/simulation avec ParaView",
+      "en": "Le couplage visualisation/simulation avec ParaView",
+      "authors": [
+        "Alexandre Ancel"
+      ],
+      "type": "COMM",
+      "venue": "Journées nationales du Développement logiciel de l'Enseignement Supérieur et de la Recherche",
+      "doi": ""
+    },
+    {
+      "id": "hal-01109767",
+      "version": 2,
+      "date": "2015-04",
+      "fr": "Hemodynamic simulations in the cerebral venous network: A study on the influence of different modeling assumptions",
+      "en": "Hemodynamic simulations in the cerebral venous network: A study on the influence of different modeling assumptions",
+      "authors": [
+        "Vincent Chabannes",
+        "Mourad Ismail",
+        "Christophe Prud'Homme",
+        "Marcela Szopos"
+      ],
+      "type": "ART",
+      "venue": "Journal of Coupled Systems and Multiscale Dynamics",
+      "doi": "10.1166/jcsmd.2015.1062"
+    },
+    {
+      "id": "hal-01217031",
+      "version": 1,
+      "date": "2015-03-14",
+      "fr": "Feel++ : A Versatile High Performance Finite Element Embedded Library into C++",
+      "en": "Feel++ : A Versatile High Performance Finite Element Embedded Library into C++",
+      "authors": [
+        "Vincent Chabannes",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COMM",
+      "venue": "SIAM Conference on Computational Science and Engineering",
+      "doi": ""
+    },
+    {
+      "id": "hal-01144116",
+      "version": 1,
+      "date": "2015",
+      "fr": "Une méthode EIM Bases Réduites simultanée pour les équations aux dérivées partielles non-linéaires et non-affines",
+      "en": "Simultaneous Empirical Interpolation and Reduced Basis method for non-linear problems",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme"
+      ],
+      "type": "ART",
+      "venue": "Comptes Rendus. Mathématique",
+      "doi": "10.1016/j.crma.2015.08.003"
+    },
+    {
+      "id": "tel-01092968",
+      "version": 2,
+      "date": "2014-12-08",
+      "fr": "Méthodes non-conformes de décomposition de domaine à grande échelle",
+      "en": "Large scale nonconforming domain decomposition methods",
+      "authors": [
+        "Abdoulaye Samaké"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/63d9e8faz6fadz4605zac7dz007ff9fb7029"
+    },
+    {
+      "id": "tel-01079415",
+      "version": 2,
+      "date": "2014-11-26",
+      "fr": "Un Framework de calcul pour la méthode des bases réduites : applications à des problèmes non-linéaire multi-physiques",
+      "en": "A computational reduced basis framework : applications to nonlinears multiphysics problems",
+      "authors": [
+        "Stéphane Veys"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/04ab888az77d5z40f4z9eb4zcd35bc4ddec1"
+    },
+    {
+      "id": "hal-01083757",
+      "version": 1,
+      "date": "2014-10-23",
+      "fr": "Reduced basis methods and high performance computing. Applications to non-linear multi-physics problems",
+      "en": "Reduced basis methods and high performance computing. Applications to non-linear multi-physics problems",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Cécile Daversin",
+        "Christophe Trophime",
+        "Stéphane Veys"
+      ],
+      "type": "COMM",
+      "venue": "Workshop Aristote",
+      "doi": ""
+    },
+    {
+      "id": "hal-01082377",
+      "version": 1,
+      "date": "2014-10-13",
+      "fr": "Bases réduites certifiées pour des problèmes multi-physiques non-linéaires de grande taille. Application au design d'aimants à haut champ",
+      "en": "Bases réduites certifiées pour des problèmes multi-physiques non-linéaires de grande taille. Application au design d'aimants à haut champ",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme",
+        "Christophe Trophime"
+      ],
+      "type": "POSTER",
+      "venue": "Journée poster des doctorants - Université de Strasbourg",
+      "doi": ""
+    },
+    {
+      "id": "hal-01082527",
+      "version": 1,
+      "date": "2014-10-04",
+      "fr": "Diffuse Optical Tomography For Tumour Detection Diffuse Optical Tomography For Tumour Detection",
+      "en": "Diffuse Optical Tomography For Tumour Detection Diffuse Optical Tomography For Tumour Detection",
+      "authors": [
+        "Zakaria Belhachmi",
+        "Guillaume Dollé",
+        "Christophe Prud'Homme",
+        "Murielle Torregrossa"
+      ],
+      "type": "POSTER",
+      "venue": "Journée Poster 2014",
+      "doi": ""
+    },
+    {
+      "id": "tel-01155718",
+      "version": 1,
+      "date": "2014-10-02",
+      "fr": "Méthodes de décomposition de domaine. Application au calcul haute performance",
+      "en": "Domain decomposition methods. Application to high-performance computing",
+      "authors": [
+        "Pierre Jolivet"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": "10.70675/d9f9064fz3d4fz4479z91f2zf4e2839644c7"
+    },
+    {
+      "id": "hal-00955232",
+      "version": 2,
+      "date": "2014-06-15",
+      "fr": "Reduced Order modeling of high magnetic field magnets",
+      "en": "Reduced Order modeling of high magnetic field magnets",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme",
+        "Christophe Trophime",
+        "Stéphane Veys"
+      ],
+      "type": "COMM",
+      "venue": "17th U.S. National Congress on Theoretical & Applied Mechanics",
+      "doi": ""
+    },
+    {
+      "id": "hal-01082318",
+      "version": 1,
+      "date": "2014-06",
+      "fr": "Écoulements aérothermiques :Benchmarks et Applications avec Feel++ et FreeFem++",
+      "en": "Écoulements aérothermiques :Benchmarks et Applications avec Feel++ et FreeFem++",
+      "authors": [
+        "O Mokhtari",
+        "A. Popescu",
+        "U. Tan",
+        "J. Traoré",
+        "X. Yau",
+        "Jean-Baptiste Wahl"
+      ],
+      "type": "REPORT",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-00762321",
+      "version": 2,
+      "date": "2014-04-21",
+      "fr": "Domain decomposition methods in Feel++",
+      "en": "Domain decomposition methods in Feel++",
+      "authors": [
+        "Abdoulaye Samake",
+        "Vincent Chabannes",
+        "Christophe Picard",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COUV",
+      "venue": "",
+      "doi": "10.1007/978-3-319-05789-7_37"
+    },
+    {
+      "id": "hal-00762742",
+      "version": 1,
+      "date": "2014",
+      "fr": "Overlapping Domain Decomposition Methods with FreeFem++",
+      "en": "Overlapping Domain Decomposition Methods with FreeFem++",
+      "authors": [
+        "Pierre Jolivet",
+        "Frédéric Hecht",
+        "Frédéric Nataf",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COUV",
+      "venue": "",
+      "doi": "10.1007/978-3-319-05789-7_28"
+    },
+    {
+      "id": "hal-00786560",
+      "version": 1,
+      "date": "2013-12",
+      "fr": "High Performance Computing for the Reduced Basis Method. Application to Natural Convection",
+      "en": "High Performance Computing for the Reduced Basis Method. Application to Natural Convection",
+      "authors": [
+        "Elisa Schenone",
+        "Stéphane Veys",
+        "Christophe Prud'Homme"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings",
+      "doi": "10.1051/proc/201343016"
+    },
+    {
+      "id": "hal-00786557",
+      "version": 1,
+      "date": "2013-12",
+      "fr": "A Reduced Basis Framework: Application to large scale non-linear multi-physics problems",
+      "en": "A Reduced Basis Framework: Application to large scale non-linear multi-physics problems",
+      "authors": [
+        "Cécile Daversin",
+        "Stéphane Veys",
+        "Christophe Trophime",
+        "Christophe Prud'Homme"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings",
+      "doi": "10.1051/proc/201343015"
+    },
+    {
+      "id": "hal-00786556",
+      "version": 1,
+      "date": "2013-12",
+      "fr": "Towards large-scale three-dimensional blood flow simulations in realistic geometries",
+      "en": "Towards large-scale three-dimensional blood flow simulations in realistic geometries",
+      "authors": [
+        "Céline Caldini Queiros",
+        "Vincent Chabannes",
+        "Mourad Ismail",
+        "Gonçalo Pena",
+        "Christophe Prud'Homme",
+        "Marcela Szopos",
+        "Ranine Tarabay"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings",
+      "doi": "10.1051/proc/201343013"
+    },
+    {
+      "id": "hal-00786554",
+      "version": 1,
+      "date": "2013-12",
+      "fr": "A Parallel Implementation of the Mortar Element Method in 2D and 3D",
+      "en": "A Parallel Implementation of the Mortar Element Method in 2D and 3D",
+      "authors": [
+        "Abdoulaye Samake",
+        "Silvia Bertoluzza",
+        "Micol Pennacchio",
+        "Christophe Prud'Homme",
+        "Chady Zaza"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings",
+      "doi": "10.1051/proc/201343014"
+    },
+    {
+      "id": "hal-00939957",
+      "version": 1,
+      "date": "2013-11-17",
+      "fr": "Scalable Domain Decomposition Preconditioners for Heterogeneous Elliptic Problems",
+      "en": "Scalable Domain Decomposition Preconditioners for Heterogeneous Elliptic Problems",
+      "authors": [
+        "Pierre Jolivet",
+        "Frédéric Hecht",
+        "Frédéric Nataf",
+        "Christophe Prud'Homme"
+      ],
+      "type": "COMM",
+      "venue": "SC13 - International Conference for High Performance Computing, Networking, Storage and Analysis",
+      "doi": "10.1145/2503210.2503212"
+    },
+    {
+      "id": "hal-00665484",
+      "version": 1,
+      "date": "2013-07",
+      "fr": "Simulation of two-fluid flows using a Finite Element/level set method. Application to bubbles and vesicle dynamics",
+      "en": "Simulation of two-fluid flows using a Finite Element/level set method. Application to bubbles and vesicle dynamics",
+      "authors": [
+        "Vincent Doyeux",
+        "Yann Guyot",
+        "Vincent Chabannes",
+        "Christophe Prud'Homme",
+        "Mourad Ismail"
+      ],
+      "type": "ART",
+      "venue": "Journal of Computational and Applied Mathematics",
+      "doi": "10.1016/j.cam.2012.05.004"
+    },
+    {
+      "id": "tel-00926232",
+      "version": 1,
+      "date": "2013-05-27",
+      "fr": "A Domain Specific Embedded Language in C++ for lowest-order methods for diffusive problem on general meshes",
+      "en": "A Domain Specific Embedded Language in C++ for lowest-order methods for diffusive problem on general meshes",
+      "authors": [
+        "Jean-Marc Gratien"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-01719445",
+      "version": 1,
+      "date": "2013",
+      "fr": "Modélisation de l'écoulement sanguin dans des réseaux vasculaires complexes",
+      "en": "Modélisation de l'écoulement sanguin dans des réseaux vasculaires complexes",
+      "authors": [
+        "Ranine Tarabay",
+        "Nicolas Passat",
+        "Christophe Prud'Homme",
+        "Marcela Szopos"
+      ],
+      "type": "POSTER",
+      "venue": "Journée de l'école doctorale MSII, Université de Strasbourg",
+      "doi": ""
+    },
+    {
+      "id": "hal-00665007",
+      "version": 1,
+      "date": "2012-12",
+      "fr": "Simulation of vesicle using level set method solved by high order finite element",
+      "en": "Simulation of vesicle using level set method solved by high order finite element",
+      "authors": [
+        "Vincent Doyeux",
+        "Vincent Chabannes",
+        "Christophe Prud'Homme",
+        "Mourad Ismail"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings",
+      "doi": "10.1051/proc/201238018"
+    },
+    {
+      "id": "hal-00662868",
+      "version": 3,
+      "date": "2012-12",
+      "fr": "Feel++: A Computational Framework for Galerkin Methods and Advanced Numerical Methods",
+      "en": "Feel++: A Computational Framework for Galerkin Methods and Advanced Numerical Methods",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Vincent Chabannes",
+        "Vincent Doyeux",
+        "Mourad Ismail",
+        "Abdoulaye Samake",
+        "Gonçalo Pena"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Proceedings",
+      "doi": "10.1051/proc/201238024"
+    },
+    {
+      "id": "hal-00762449",
+      "version": 1,
+      "date": "2012-09-12",
+      "fr": "A computational framework for certified reduced basis methods: applications to multiphysics problems",
+      "en": "A computational framework for certified reduced basis methods: applications to multiphysics problems",
+      "authors": [
+        "Vincent Chabannes",
+        "Cécile Daversin",
+        "Christophe Prud'Homme",
+        "Abdoulaye Samake",
+        "Christophe Trophime",
+        "Stéphane Veys"
+      ],
+      "type": "COMM",
+      "venue": "Eccomas'12 MS403-2 - Reduced order modeling strategies for parametrized PDEs",
+      "doi": ""
+    },
+    {
+      "id": "hal-00762442",
+      "version": 1,
+      "date": "2012-09-12",
+      "fr": "Advances in Feel++: a domain specific embedded language in C++ for partial differential equations",
+      "en": "Advances in Feel++: a domain specific embedded language in C++ for partial differential equations",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Vincent Chabannes",
+        "Vincent Doyeux",
+        "Mourad Ismail",
+        "Abdoulaye Samake",
+        "Gonçalo Pena",
+        "Cécile Daversin",
+        "Christophe Trophime"
+      ],
+      "type": "COMM",
+      "venue": "Eccomas'12 - European Congress on Computational Methods in Applied Sciences and Engineering",
+      "doi": ""
+    },
+    {
+      "id": "hal-00762494",
+      "version": 1,
+      "date": "2012-08-20",
+      "fr": "Bases réduites pour des problèmes industriels",
+      "en": "Bases réduites pour des problèmes industriels",
+      "authors": [
+        "Rachida Chakir",
+        "Yvon Maday",
+        "Philippe Parnaudeau",
+        "Christophe Prud'Homme",
+        "Christophe Trophime",
+        "Stéphane Veys",
+        "Cécile Daversin"
+      ],
+      "type": "COMM",
+      "venue": "Workshop AMIES-CEMRACS sur le HPC",
+      "doi": ""
+    },
+    {
+      "id": "hal-00762458",
+      "version": 1,
+      "date": "2012-06-04",
+      "fr": "Reduced order modeling of high magnetic field magnets",
+      "en": "Reduced order modeling of high magnetic field magnets",
+      "authors": [
+        "Cécile Daversin",
+        "Christophe Prud'Homme",
+        "Christophe Trophime",
+        "Stéphane Veys"
+      ],
+      "type": "COMM",
+      "venue": "FEM 2012 - 11th International Workshop on Finite Elements for Microwave Engineering",
+      "doi": ""
+    },
+    {
+      "id": "hal-00659314",
+      "version": 1,
+      "date": "2012-05",
+      "fr": "A priori convergence of the Greedy algorithm for the parametrized reduced basis method",
+      "en": "A priori convergence of the Greedy algorithm for the parametrized reduced basis method",
+      "authors": [
+        "Annalisa Buffa",
+        "Yvon Maday",
+        "Anthony T. Patera",
+        "Christophe Prud'Homme",
+        "Gabriel Turinici"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Mathematical Modelling and Numerical Analysis",
+      "doi": "10.1051/m2an/2011056"
+    },
+    {
+      "id": "hal-00657154",
+      "version": 1,
+      "date": "2011-11-14",
+      "fr": "High order fluid structure interaction in 2D and 3D: Application to blood flow in arteries",
+      "en": "High order fluid structure interaction in 2D and 3D: Application to blood flow in arteries",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Gonçalo Pena",
+        "Vincent Chabannes"
+      ],
+      "type": "COMM",
+      "venue": "ACOMEN 11 - 5th International Conference on Advanced COmputational Methods in ENgineering",
+      "doi": ""
+    },
+    {
+      "id": "hal-00657099",
+      "version": 1,
+      "date": "2011-09-01",
+      "fr": "A Fast High Order Arbitrary Lagrangian Eulerian Transformation",
+      "en": "A Fast High Order Arbitrary Lagrangian Eulerian Transformation",
+      "authors": [
+        "Gonçalo Pena",
+        "Vincent Chabannes",
+        "Christophe Prud'Homme"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-00609212",
+      "version": 1,
+      "date": "2011-06-30",
+      "fr": "A successive constraint method with minimal offline constraints for lower bounds of parametric coercivity constant",
+      "en": "A successive constraint method with minimal offline constraints for lower bounds of parametric coercivity constant",
+      "authors": [
+        "Sylvain Vallaghé",
+        "Michel Fouquembergh",
+        "Annabelle Le Hyaric",
+        "Christophe Prud'Homme"
+      ],
+      "type": "UNDEFINED",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-00390153",
+      "version": 1,
+      "date": "2009-11-05",
+      "fr": "High order fluid-structure interaction",
+      "en": "High order fluid-structure interaction",
+      "authors": [
+        "Christophe Prud'Homme"
+      ],
+      "type": "COMM",
+      "venue": "ECM'09 - International Conference of Microfluidics and Complex flow",
+      "doi": ""
+    },
+    {
+      "id": "tel-00764421",
+      "version": 1,
+      "date": "2009-10-01",
+      "fr": "Approximation élément spectral des équations de Navier-Stokes Incompressibles dans un domaine mobile et applications",
+      "en": "Spectral element approximation of the incompressible Navier-Stokes equations in a moving domain and applications",
+      "authors": [
+        "Gonçalo Pena"
+      ],
+      "type": "THESE",
+      "venue": "",
+      "doi": ""
+    },
+    {
+      "id": "hal-01220801",
+      "version": 1,
+      "date": "2004",
+      "fr": "Reduced-basis output bounds for approximately parametrized elliptic coercive partial differential equations",
+      "en": "Reduced-basis output bounds for approximately parametrized elliptic coercive partial differential equations",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Anthony T. Patera"
+      ],
+      "type": "ART",
+      "venue": "Computing and Visualization in Science",
+      "doi": "10.1007/s00791-003-0119-7"
+    },
+    {
+      "id": "hal-01220804",
+      "version": 1,
+      "date": "2003-11",
+      "fr": "Reduced-basis approximation of the viscous Burgers equation: rigorous a posteriori error bounds",
+      "en": "Reduced-basis approximation of the viscous Burgers equation: rigorous a posteriori error bounds",
+      "authors": [
+        "Karen Veroy",
+        "Christophe Prud'Homme",
+        "Anthony T. Patera"
+      ],
+      "type": "ART",
+      "venue": "Comptes rendus de l'Académie des sciences. Série I, Mathématique [1984-2001]",
+      "doi": "10.1016/j.crma.2003.09.023"
+    },
+    {
+      "id": "hal-01219051",
+      "version": 1,
+      "date": "2003",
+      "fr": "A Posteriori Error Bounds for Reduced-Basis Approximation of Parametrized Noncoercive and Nonlinear Elliptic Partial Differential Equations",
+      "en": "A Posteriori Error Bounds for Reduced-Basis Approximation of Parametrized Noncoercive and Nonlinear Elliptic Partial Differential Equations",
+      "authors": [
+        "Karen Veroy",
+        "Christophe Prud'Homme",
+        "Dimitrios V. Rovas",
+        "Anthony T. Patera"
+      ],
+      "type": "COMM",
+      "venue": "16th AIAA Computational Fluid Dynamics Conference",
+      "doi": ""
+    },
+    {
+      "id": "hal-01220802",
+      "version": 1,
+      "date": "2002",
+      "fr": "A Mathematical and Computational Framework for Reliable Real-Time Solution of Parametrized Partial Differential Equations",
+      "en": "A Mathematical and Computational Framework for Reliable Real-Time Solution of Parametrized Partial Differential Equations",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Dimitrios V. Rovas",
+        "Karen Veroy",
+        "Anthony T. Patera"
+      ],
+      "type": "ART",
+      "venue": "ESAIM: Mathematical Modelling and Numerical Analysis",
+      "doi": "10.1051/m2an:2002035"
+    },
+    {
+      "id": "hal-00798352",
+      "version": 1,
+      "date": "2002",
+      "fr": "Reduced--Basis Output Bound Methods for Parametrized Partial Differential Equations",
+      "en": "Reduced--Basis Output Bound Methods for Parametrized Partial Differential Equations",
+      "authors": [
+        "Christophe Prud'Homme",
+        "D.V Rovas",
+        "K. Veroy",
+        "L. Machiels",
+        "Yvon Maday",
+        "Anthony T. Patera",
+        "Gabriel Turinici"
+      ],
+      "type": "COMM",
+      "venue": "Proceedings SMA Symposium",
+      "doi": ""
+    },
+    {
+      "id": "hal-00798326",
+      "version": 1,
+      "date": "2001-11-02",
+      "fr": "Reliable Real-Time Solution of Parametrized Partial Differential Equations: Reduced-Basis Output Bound Methods",
+      "en": "Reliable Real-Time Solution of Parametrized Partial Differential Equations: Reduced-Basis Output Bound Methods",
+      "authors": [
+        "Christophe Prud'Homme",
+        "Dimitrios V. Rovas",
+        "Karen Veroy",
+        "Luc Machiels",
+        "Yvon Maday",
+        "Anthony T. Patera",
+        "Gabriel Turinici"
+      ],
+      "type": "ART",
+      "venue": "Journal of Fluids Engineering",
+      "doi": "10.1115/1.1448332"
+    }
+  ]
+}

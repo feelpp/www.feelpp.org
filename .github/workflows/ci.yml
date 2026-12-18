@@ -2,11 +2,18 @@ name: Website
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '37 0 * * *'
+      timezone: Europe/Paris
   workflow_dispatch:
   pull_request:
 
 permissions:
   contents: read
+
+concurrency:
+  group: website-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -21,6 +28,13 @@ jobs:
           node-version: 24
           cache: npm
           cache-dependency-path: site/package-lock.json
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python3 scripts/test_harvest.py
+      - name: Harvest FEEL publications from HAL
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/harvest.py
       - run: npm ci
       - run: npm run check
       - run: npm run build

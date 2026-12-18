@@ -59,3 +59,20 @@ All four films are silent. No synthetic geometries are used.
 - Eye2Brain uses the 2021 eye-mesh.msh interfaces and the separate
   thermal recording heat-eye-cut.mp4 by Thomas Saigre.
 - The JNL-G system diagram is from the Cemosis project page.
+
+## Publications
+
+The Website workflow refreshes the [FEEL collection](https://hal.science/FEEL)
+at 00:37 Europe/Paris each night and on main pushes and manual runs. It
+queries HAL for `collCode_s:FEEL`, validates each page, retains the latest
+version per HAL ID and sorts by production date. Publication titles use
+HAL translations when available, falling back to the original title.
+
+Run `python3 scripts/test_harvest.py` and `python3 scripts/harvest.py`
+from `site/` to refresh locally. Pull requests and offline builds use the
+checked-in snapshot. The nightly build updates the Pages artifact without
+writing commits. An unsuccessful refresh stops deployment and leaves the
+previous site online. Retry via Actions → Website → Run workflow.
+
+The four latest items appear below News. Search and filters run locally.
+Maintain optional project cross-links by HAL ID in `src/Publications.astro`.
